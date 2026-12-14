@@ -30,10 +30,10 @@ keybind = alt+shift+j=goto_split:down
 keybind = alt+shift+k=goto_split:up
 keybind = alt+shift+l=goto_split:right
 
-keybind = alt+shift+alt+h=resize_split:left,10
-keybind = alt+shift+alt+j=resize_split:down,10
-keybind = alt+shift+alt+k=resize_split:up,10
-keybind = alt+shift+alt+l=resize_split:right,10
+keybind = ctrl+shift+alt+h=resize_split:left,10
+keybind = ctrl+shift+alt+j=resize_split:down,10
+keybind = ctrl+shift+alt+k=resize_split:up,10
+keybind = ctrl+shift+alt+l=resize_split:right,10
 
 keybind = alt+shift+o=new_split:left
 keybind = alt+shift+p=new_split:down
